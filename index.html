@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary ❤️</title>
+    <!-- Modern Web Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Music Audio Tag -->
+    <audio id="bgMusic" loop preload="auto">
+        <!-- Custom background music (No Spaces) -->
+        <source src="photos/background-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Music Control -->
+    <button id="musicToggle" class="music-btn" title="Toggle Music">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <!-- Entry Overlay for Autoplay -->
+    <div id="welcome-overlay" class="welcome-overlay">
+        <div class="welcome-content">
+            <i class="fas fa-heart beat-anim heart-icon"></i>
+            <h1 class="welcome-title">Welcome My Love</h1>
+            <p class="welcome-subtitle">Tap anywhere to open your surprise...</p>
+        </div>
+    </div>
+
+    <!-- Floating Hearts Overlay -->
+    <div id="hearts-container"></div>
+
+    <!-- 1. Landing Page -->
+    <header class="hero section" id="home">
+        <div class="hero-content">
+            <h1 class="reveal-text">Hi Laxmipriya, I made something just for you ❤️</h1>
+            <p class="subtitle fade-in-delay">A little journey through our beautiful moments together...</p>
+            <a href="#" id="surpriseVideoBtn" class="btn primary-btn fade-in-delay-2">Click to see surprise <i
+                    class="fas fa-heart"></i></a>
+        </div>
+    </header>
+
+    <!-- 2. Timeline Section -->
+    <section class="timeline-section section" id="timeline">
+        <h2 class="section-title reveal">That Day</h2>
+        <div class="timeline">
+
+            <div class="timeline-item left reveal">
+                <div class="timeline-content">
+                    <span class="date">1st April,2017</span>
+                    <h3>First Meet</h3>
+                    <p>The day you walked into my life and changed everything forever. Your smile lit up the whole room.
+                    </p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- 3. Memory Gallery -->
+    <section class="gallery-section section" id="gallery">
+        <h2 class="section-title reveal">Precious Memories</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM.jpeg" alt="Memory 1">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (1).jpeg" alt="Memory 2">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (2).jpeg" alt="Memory 3">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (3).jpeg" alt="Memory 4">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (4).jpeg" alt="Memory 5">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (5).jpeg" alt="Memory 6">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (6).jpeg" alt="Memory 7">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (7).jpeg" alt="Memory 8">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (8).jpeg" alt="Memory 9">
+            </div>
+            <div class="gallery-item reveal">
+                <img src="photos/WhatsApp Image 2026-03-28 at 5.42.07 PM (9).jpeg" alt="Memory 10">
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox for Gallery Preview -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged Image">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <!-- Video Lightbox for Surprise -->
+    <div id="video-lightbox" class="lightbox">
+        <span class="close-lightbox" id="close-video">&times;</span>
+        <video id="surprise-video" class="lightbox-content" controls>
+            <source src="love.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <!-- 4. Love Notes Section -->
+    <section class="notes-section section" id="notes">
+        <div class="notes-container reveal">
+            <h2 class="section-title">Love Notes</h2>
+            <div class="typewriter-box">
+                <p id="typewriter-text" class="typewriter"></p>
+                <span class="cursor">|</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Interactive Section -->
+    <section class="interactive-section section" id="interactive">
+        <div class="question-box reveal">
+            <h2 class="dancing-title">Do you love me?</h2>
+            <div class="buttons-container">
+                <button id="yesBtn" class="btn yes-btn">Yes ❤️</button>
+                <button id="noBtn" class="btn no-btn">No 😏</button>
+            </div>
+            <div id="sweetMessage" class="hidden-message">
+                <p>I knew it! I love you endlessly! 💖🥰</p>
+                <div class="small-hearts">💖 💝 💕 💞 💓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Final Surprise Section -->
+    <section class="final-section section" id="surprise">
+        <div class="final-content reveal">
+            <h1 class="huge-title">Happy Love Anniversary ❤️</h1>
+            <p class="final-message">Thank you for being the most amazing part of my life. I cherish every moment with
+                you, and I can't wait for all our tomorrows.</p>
+
+            <div class="countdown-wrapper">
+                <h3 class="countdown-title">Countdown to April 1st</h3>
+                <div id="countdown" class="countdown">
+                    <div class="time-box">
+                        <span id="c-days">00</span>
+                        <small>Days</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="c-hours">00</span>
+                        <small>Hours</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="c-minutes">00</span>
+                        <small>Minutes</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="c-seconds">00</span>
+                        <small>Seconds</small>
+                    </div>
+                </div>
+            </div>
+
+            <button id="confettiBtn" class="btn primary-btn pulse-anim">Click for a Surprise! ✨</button>
+        </div>
+    </section>
+
+    <!-- Confetti JS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
